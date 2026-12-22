@@ -30,10 +30,8 @@ from zoneinfo import ZoneInfo
 import bibtexparser
 import flatdict as fd
 from pynxtools.dataconverter.convert import convert
-from pynxtools.dataconverter.helpers import (
-    get_nxdl_root_and_path,
-    get_pynxtools_version,
-)
+from pynxtools.dataconverter.helpers import get_pynxtools_version
+from pynxtools.nexus.utils import get_nxdl_root_and_path
 from pynxtools_em import get_pynxtools_em_version
 
 from pynxtools_microstructure import get_pynxtools_microstructure_version
